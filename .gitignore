@@ -1,0 +1,7 @@
+node_modules/
+dist/
+coverage/
+.env
+
+# Advent of Code asks players not to publish puzzle inputs
+src/day*/input.txt
